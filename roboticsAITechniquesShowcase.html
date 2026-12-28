@@ -1,0 +1,157 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Nigel's Game Dev Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="inner">
+
+							<!-- Logo -->
+								<a href="../index.html" class="logo">
+									<span class="symbol"><img src="../images/game-development.svg" alt="" /></span><span class="title">Nigel's Software Development Portfolio</span>
+								</a>
+
+							<!-- Nav -->
+								<nav>
+									<ul>
+										<li><a href="#menu">Menu</a></li>
+									</ul>
+								</nav>
+						</div>
+					</header>
+
+				<!-- Menu -->
+				<nav id="menu">
+					<h2>Menu</h2>
+					<ul>
+						<li><a href="../index.html">Projects</a></li>
+						<li><a href="../aboutMe.html">About Me</a></li>
+                        <li><a href="../files/Nigel_Charleston_Resume_New.pdf">Resume</a></li>
+						<li><a href="../roboticsAITechniquesShowcase.html">Robotics: AI Techniques Showcase</a></li>
+                        <li><a href="../desolationPlace.html">Desolation Place</a></li>
+						<li><a href="../io.html">IO</a></li>
+                        <li><a href="../magicHat.html">The Magic Hat</a></li>
+                        <li><a href="../automationGenerationBlog.html">Research Project On Procedural Generation</a></li>
+						<li><a href="../zelda.html">Zelda</a></li>
+					</ul>
+                </nav>
+                <div id="main">
+					<div class="inner">
+						<h1>Robotics: AI Techniques Project Showcase</h1>
+						<p>
+							While enrolled in Georgia Tech's Robotics: AI Techniques course, I did extensive programming assignments covering important
+							aspects of self driving cars. Subject material included probablistic inference, localization and tracking, and path planning and search.
+							Below is a showcase of the programming assignments I did using Python:
+						</p>
+						<h2>Indiana Drones: SLAM and Navigation</h2>
+							<p>
+								In this project, a drone in a 2D environment searches for treasure in an unmapped jungle:
+								<ul>
+									<li><strong>Mapping and Localization:</strong> Build a map of the tree positions
+										while tracking the drone's own position and orientation from noisy data (SLAM). 
+										We must also compute the heading of the trees with respect to the drone's current position.
+									</li>
+									<li>
+										<strong>Navigation:</strong> Using the SLAM implementation, we steer the drone to a given treasure while avoiding collisions with
+										the trees, then extract the loot.
+									</li>
+								</ul>
+							
+                            <style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/SLAM/locate_robot_and_trees.mp4' frameborder='0' allowfullscreen></iframe></div>
+							<style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/SLAM/slam_treasure.mp4' frameborder='0' allowfullscreen></iframe></div>
+							</p>
+						<h2>Warehouse Simulation: Dynamic Programming</h2>
+							<p>
+								A robot needs a plan to navigate a warehouse environment from any starting position. In order to do this, I implemented the following:
+								<ul>
+									<li><strong>Predict the movement:</strong> Given the robot position, I computed the best action at every location by using the dynamic programming technique. The robot
+										map stores the most optimal action for picking up and delivering a box across the warehouse floor.
+									</li>
+									<li>
+										<strong>Account for uncertain movement:</strong> Extend the functionality of the planning to account for a robot that probablistically drifts from its intended direction.
+									</li>
+								</ul>
+							
+                            <style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/policy_search/policy_search_part_a.mp4' frameborder='0' allowfullscreen></iframe></div>
+							<style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/policy_search/robot_policy_part_b.mp4' frameborder='0' allowfullscreen></iframe></div>
+							</p>
+						<h2>Drone Flight Control: PID (Proportional-Integral-Derivative)</h2>
+							<p>
+								A drone in a simulated 2D environment has to take off and reached a configured target. Once at that target, the robot must hover and maintain its control. A PID controller was implemented to solve for the following constraints:
+								<ul>
+									<li><strong>Altitude control:</strong> My implementation controlled the thrust and hold height needed for the drone to climb in altitude.
+									</li>
+									<li>
+										<strong>Horizontal control:</strong> I also had to control the tilt needed to move the drone sideways.
+									</li>
+								</ul>
+								In addition, I developed a coordinate ascent algorithm (also know as "twiddle") to optimize the PID gain parameters for smoothly controlling the robots horizontal and vertical positioning.
+							<style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/pid/drone_pid_1_vertical.mp4' frameborder='0' allowfullscreen></iframe></div>
+							<style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/pid/drone_pid_vertical_horizontal.mp4' frameborder='0' allowfullscreen></iframe></div>
+							</p>
+						<h2>Warehouse Simulation: Path Search and Path Smoothing</h2>
+							<p>
+								In a 2D warehouse environment with walls and obstacles, a robot had to deliver boxes to a drop zone. In order to accomplish this, I designed and implemented an algorithm to do the following:
+								<ul>
+									<li><strong>Delivery planning:</strong> Implemented an A*star algorithm with euclidian distance heuristic to plan low-cost routes to collect the boxes and deliver them in the given order.
+										The objective here was to explore as little of the warehouse environment as possible.
+									</li>
+									<li>
+										<strong>Path smoothing:</strong> Extended the project to turn rigid delivery routes to a charging station into shorter routes. The new routes contained gentler turns, and avoided collisions while staying close to the original path.
+									</li>
+								</ul>
+							
+                            <style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/path_finding/deliver_crates.mp4' frameborder='0' allowfullscreen></iframe></div>
+                            <img src="/images/RoboticsAITechniqueShowCase/path_finding/path_smoothing.png" alt="Example of a path that was smoothed." style="width:100%;height:auto;">
+							</p>
+						<h2>Solar System Localization: Particle Filter</h2>
+							<p>
+									In this assignment, a satellite has to determine where it is after entering the solar system at an unknown location. This project involed:
+									<li><strong>Localization:</strong> Implemented a particle filter to estimate the satilite position given noisy measurments of each planet's gravitational force.
+									</li>
+									<li>
+										<strong>Communication:</strong> Developed an alternate particle filter that localizes the satelite based on how sunlit each planet was. Then, I computed
+										a angle between the localized satellite to the home planet to transmit the required radio message.
+									</li>
+								</ul>
+							<style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/particle_filter/particle_filter_localization.mp4' frameborder='0' allowfullscreen></iframe></div>
+							<style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/particle_filter/satilite_transmission.mp4' frameborder='0' allowfullscreen></iframe></div>
+							</p>
+						<h2>Asteroid Hopping: Tracking and Object Prediction</h2>
+							<p>
+									In this project, a stranded spaceship must get home by hopping between moving asteroids. This project was staged into two parts:
+									<li><strong>State Estimation:</strong> Implemented a linear kalman filter to predict the locations of each asteroid one step into the future, given noisy sensor readings of the positions.
+									</li>
+									<li>
+										<strong>Navigation:</strong> Use asteroid predictions to choose which asteroid to jump to next. My algorithm had to plan a series of asteroid jumps in order to reach
+										the end goal without going out of bounds, or jumping to meteors not in proximity of the spaceship.
+									</li>
+								</ul>
+							</p>
+							<style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/kalman_filter/meteor_localization.mp4' frameborder='0' allowfullscreen></iframe></div>
+							<style>.embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }</style><div class='embed-container'><iframe src='/images/RoboticsAITechniqueShowCase/kalman_filter/spaceship_navigation.mp4' frameborder='0' allowfullscreen></iframe></div>
+					</div>
+                </div>
+            </div>
+            <!-- Scripts -->
+                <script src="../assets/js/jquery.min.js"></script>
+                <script src="../assets/js/browser.min.js"></script>
+                <script src="../assets/js/breakpoints.min.js"></script>
+                <script src="../assets/js/util.js"></script>
+                <script src="../assets/js/main.js"></script>
+        </body>
+    </html>
