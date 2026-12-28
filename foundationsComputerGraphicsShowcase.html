@@ -1,0 +1,122 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Nigel's Game Dev Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="inner">
+
+							<!-- Logo -->
+								<a href="../index.html" class="logo">
+									<span class="symbol"><img src="../images/game-development.svg" alt="" /></span><span class="title">Nigel's Software Development Portfolio</span>
+								</a>
+
+							<!-- Nav -->
+								<nav>
+									<ul>
+										<li><a href="#menu">Menu</a></li>
+									</ul>
+								</nav>
+						</div>
+					</header>
+
+				<!-- Menu -->
+				<nav id="menu">
+					<h2>Menu</h2>
+					<ul>
+						<li><a href="../index.html">Projects</a></li>
+						<li><a href="../aboutMe.html">About Me</a></li>
+                        <li><a href="../files/Nigel_Charleston_Resume_New.pdf">Resume</a></li>
+						<li><a href="../roboticsAITechniquesShowcase.html">Robotics: AI Techniques Showcase</a></li>
+						<li><a href="../foundationsComputerGraphicsShowcase.html">Foundations Of Computer Graphics Showcase</a></li>                        
+                        <li><a href="../desolationPlace.html">Desolation Place</a></li>
+						<li><a href="../io.html">IO</a></li>
+                        <li><a href="../magicHat.html">The Magic Hat</a></li>
+                        <li><a href="../automationGenerationBlog.html">Research Project On Procedural Generation</a></li>
+						<li><a href="../zelda.html">Zelda</a></li>
+					</ul>
+                </nav>
+                <div id="main">
+					<div class="inner">
+                        <h1>Foundations Of Computer Graphics: Project Showcase</h1>
+                        <p>
+                            The first class I took while enrolled in Georgia Tech's Online Masters of Computer Science program (OMSCS) was the Foundations of Computer Graphics.
+                            I implemented various rendering techniques pertaining to ray tracing in the first half of the class, and later implemented implicit functions and mesh manipulation
+                            techniques in the second half. All projects were done in Java using its Processing graphics library:
+                        </p>
+                        <h2>Ray Tracing</h2>
+                        <p>
+                            A ray tracer is software that can create realistic 3D images by shooting virtual rays from a camera into objects contained in
+                            a virtual scene. Upon the rays hitting those objects, it calculates how light interacts with surfaces to produce shadows, reflections, and shading. The ray tracer was built in three stages:
+                            <ul>
+                                <li><strong>Part 1, Basic tracer:</strong> The base ray tracer casts a ray through each pixel in the image and finds the closest box to hit. It also visualizes surface directions (normals) as colors
+                                    to help with debugging.
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/basicRenderer/part1-6-BasicRenderer.png" alt="Basic image with no lighting." style="width:100%;height:auto;">
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/basicRenderer/part1-6-NormalRenderer.png" alt="Normals visualized to support debugging." style="width:100%;height:auto;">
+                                </li>
+                                <li>
+                                    <strong>Part 2, shading and optimization:</strong> Extends the ray tracer by adding the ability to detect triangle intersection with the rays. This allows for more
+                                    complex shapes to be rendered. With that, lambertian reflectance model and shadow rays are introduced to allow for shading of surfaces. New optimizations are also introduced which allows for reusable copies of objects (surface instancing)
+                                    to be efficiently transformed. To support the tracing of complex meshes, such as the Stanford Bunny, a bounding volume hierarchy (BVH) is introduced. This data structure groups nearby geometric surfaces together into nested bounding boxes,
+                                    allowing for rays to skip empty space and reduce intersection tests to speed up rendering. 
+                                </li>
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/shadedRenderer/part2-3-ShadedRenderer.png" alt="Lighting for a complex shape with each side having a different colour." style="width:100%;height:auto;">
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/shadedRenderer/part2-9-ShadedRenderer.png" alt="Standford Bunny with lighting." style="width:100%;height:auto;">
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/shadedRenderer/part2-11-ShadedRenderer.png" alt="GT sign with lighting." style="width:100%;height:auto;">
+                                <li>
+                                    <strong>Part 3, distribution ray tracing:</strong> Add in support for spheres, reflections, shiny highlights and smoother edges. This version of the ray tracer also samples many rays per pixel,
+                                    allowing for the creation of soft shadows, motion blur and camera-style depth of field.
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/advancedRenderer/part3-4-AdvancedRenderer.png" alt="sphere with specular highlight and shadow." style="width:100%;height:auto;">
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/advancedRenderer/part3-5-AdvancedRenderer.png" alt="camera fov." style="width:100%;height:auto;">
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/advancedRenderer/part3-8-AdvancedRenderer.png" alt="reflection of Standford bunny." style="width:100%;height:auto;">
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/advancedRenderer/part3-9-AdvancedRenderer.png" alt="reflection of Standford bunny bouncing off multiple spheres." style="width:100%;height:auto;">
+                                    <img src="/images/FoundationsComputerGraphicsShowCase/advancedRenderer/part3-10-AdvancedRenderer.png" alt="GT sign with reflective surfaces and multiple spheres." style="width:100%;height:auto;">
+                                </li>
+                            </ul>
+                        </p>
+                        <h2>Implicit Surfaces</h2>
+                        <p>
+                            Shapes can be defined by mathmatical functions instead of triangles. In this assignment, I implemented functions which can describe shapes such as spheres, lines, and rings. These shapes can
+                            be blended together, then twisted, tapered, and carved into new shapes. For an extra credit portion of the assignment, I put together the various functions I implemented to render a pumpkin monster (which can be
+                            viewed in the last screenshot of this section).
+                            <img src="/images/FoundationsComputerGraphicsShowCase/implicitFunction/lineSegment.png" alt="line segment." style="width:100%;height:auto;">
+                            <img src="/images/FoundationsComputerGraphicsShowCase/implicitFunction/threeToruses.png" alt="3 toruses blended together." style="width:100%;height:auto;">
+                            <img src="/images/FoundationsComputerGraphicsShowCase/implicitFunction/twistTaper.png" alt="line segment that has been twisted and tapered." style="width:100%;height:auto;">
+                            <img src="/images/FoundationsComputerGraphicsShowCase/implicitFunction/blobbySquare.png" alt="square made with 4 blended line segments." style="width:100%;height:auto;">
+                            <img src="/images/FoundationsComputerGraphicsShowCase/implicitFunction/extraCredit.png" alt="pumpkin monster w/ line segments, rings, taper blended together." style="width:100%;height:auto;">
+                        </p>
+                        <h2>Mesh Manipulation</h2>
+                        <p>
+                            3D models are composed of connected triangles called meshes. The last project of the course involved writing code to load meshes and track how their triangles are connected to each other.
+                            With this information, I then added detail using Loop and Butterfly subdivision, and removed surface noise using Laplacian and Taubin smoothing.
+                            <img src="/images/FoundationsComputerGraphicsShowCase/meshOperations/scene1.png" alt="tetrahedron w/ 5 iterations of Butterfly subdivision." style="width:100%;height:auto;">
+                            <img src="/images/FoundationsComputerGraphicsShowCase/meshOperations/scene3.png" alt="torus with 2 iterations of loop subdivision." style="width:100%;height:auto;">
+                            <img src="/images/FoundationsComputerGraphicsShowCase/meshOperations/scene4.png" alt="Stanford bunny with 2 iterations of loop subdivision - smooth shading." style="width:100%;height:auto;">
+                            <img src="/images/FoundationsComputerGraphicsShowCase/meshOperations/scene9.png" alt="Noisy Stanford bunny with 40 iterations of Taubin smoothing." style="width:100%;height:auto;">
+                            <img src="/images/FoundationsComputerGraphicsShowCase/meshOperations/scene10.png" alt="Noisy torus with 40 iterations of Taubin smoothing - smooth shading." style="width:100%;height:auto;">
+                        </p>
+					</div>
+                </div>
+            </div>
+            <!-- Scripts -->
+                <script src="../assets/js/jquery.min.js"></script>
+                <script src="../assets/js/browser.min.js"></script>
+                <script src="../assets/js/breakpoints.min.js"></script>
+                <script src="../assets/js/util.js"></script>
+                <script src="../assets/js/main.js"></script>
+        </body>
+    </html>
