@@ -1,0 +1,103 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Nigel's Game Dev Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="inner">
+
+							<!-- Logo -->
+								<a href="../index.html" class="logo">
+									<span class="symbol"><img src="../images/game-development.svg" alt="" /></span><span class="title">Nigel's Software Development Portfolio</span>
+								</a>
+
+							<!-- Nav -->
+								<nav>
+									<ul>
+										<li><a href="#menu">Menu</a></li>
+									</ul>
+								</nav>
+						</div>
+					</header>
+
+				<!-- Menu -->
+				<nav id="menu">
+					<h2>Menu</h2>
+					<ul>
+						<li><a href="index.html">Projects</a></li>
+						<li><a href="aboutMe.html">About Me</a></li>
+                        <li><a href="files/Nigel_Charleston_Resume_New.pdf">Resume</a></li>
+						<li><a href="roboticsAITechniquesShowcase.html">Robotics: AI Techniques Showcase</a></li>
+						<li><a href="computerAnimationShowcase.html">CS 7496: Computer Animation Showcase</a></li>
+						<li><a href="foundationsComputerGraphicsShowcase.html">Foundations Of Computer Graphics Showcase</a></li>                        
+						<li><a href="desolationPlace.html">Desolation Place</a></li>
+						<li><a href="io.html">IO</a></li>
+                        <li><a href="magicHat.html">The Magic Hat</a></li>
+                        <li><a href="automationGenerationBlog.html">Research Project On Procedural Generation</a></li>
+						<li><a href="zelda.html">Zelda</a></li>
+					</ul>
+                </nav>
+                <div id="main">
+					<div class="inner">
+                        <h1>Computer Animation: Project Showcase</h1>
+                        <p>
+                            While taking Georgia Tech's Computer Animation course, I had the opportunity to learn the mathmatical concepts and
+                            algorithms necessary for kinematics and physics-based animations. The below projects were done using python and its
+                            numpy library for linear algebra:
+                        </p>
+                        <h2>Twister - Inverse Kinematics</h2>
+                        <p>
+                            Implemented Inverse Kinematic solver for a virtual Twister game. Given the target position for a point on the body structure,
+                            the solver determines the joint angles needed to reach it.
+                            <video controls muted playsinline preload="metadata" style="display: block; width: 100%; max-width: 700px; height: auto; margin: 0 auto;"> <source src="/images/comptuerAnimationShowcase/p5_twister/twister.mp4" type="video/mp4">
+                            </video>
+                        </p>
+                        <h2>Rigid Body Simulator</h2>
+                        <p>
+                            Developed a rigid body simulator for solid objects that move, rotate, and collide. To demonstrate the simulator,
+                            several spheres and cubes are dropped onto a fixed plane under gravity.
+                            <video controls muted playsinline preload="metadata" style="display: block; width: 100%; max-width: 700px; height: auto; margin: 0 auto;"> <source src="/images/comptuerAnimationShowcase/p4_rigid_body/rigid_body.mp4" type="video/mp4">
+                            </video>
+                        </p>
+                        <h2>Tinkertoy - Constrained Motion</h2>
+                        <p>
+                            Simulated two beads moving undergravity, with one bead confined to a circular wire and the other attached
+                            to the first via a rigid rod. Implemented constraints that kept the connections intact while the beads swung and moved
+                            naturally.
+                            <video controls muted playsinline preload="metadata" style="display: block; width: 100%; max-width: 700px; height: auto; margin: 0 auto;"> <source src="/images/comptuerAnimationShowcase/p3_tinkertoy/midpoint_integrator.mp4" type="video/mp4">
+                            </video>
+                        </p>
+                        <h2>Numerical Integrators - Simulating a Falling Ball</h2>
+                        <p>
+                            Simulated a ball in free fall. I implemented four numberical methods (Explicit Euler, Midpoint, RK4, and Implicit Euler)
+                            and compared them with the exact analytical solution. The Midpoint and RK4 solutions matched the exact solution, while the two Euler
+                            methods drifted from it.
+                            <video controls muted playsinline preload="metadata" style="display: block; width: 100%; max-width: 700px; height: auto; margin: 0 auto;"> <source src="/images/comptuerAnimationShowcase/p2_integrator/free_fall_animation.mp4" type="video/mp4">
+                            </video>
+                            <img src="/images/comptuerAnimationShowcase/p2_integrator/freefall_sim_plot.png" alt="plot of integrator performance" style="width:100%;height:auto;">
+                        </p>
+					</div>
+                </div>
+            </div>
+            <!-- Scripts -->
+                <script src="../assets/js/jquery.min.js"></script>
+                <script src="../assets/js/browser.min.js"></script>
+                <script src="../assets/js/breakpoints.min.js"></script>
+                <script src="../assets/js/util.js"></script>
+                <script src="../assets/js/main.js"></script>
+        </body>
+    </html>
